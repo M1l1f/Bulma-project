@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bulma.min.css">
+</head>
+<body>
+     <nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a href="index.html" class="navbar-item logo">IT Sprint</a>
+
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+
+  <div id="navbarBasicExample" class="navbar-menu">
+
+    <div class="navbar-end">
+      <a class="navbar-item" href="index.html">
+        Главная
+      </a>
+
+      <a href="about.html" class="navbar-item">
+        О нас
+      </a>
+
+      <a href="contact.html" class="navbar-item">
+        Контакты
+      </a>
+    </div>
+    <div class="navbar-item">
+      <div class="buttons">
+        <a class="button is-dark" href="signin.html">
+          <strong>зарегестрироваться</strong>
+        </a>
+        <a href="login.html" class="button is-light">
+          Войти
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+    <progress class="progress is-small is-link" value="100" max="100"></progress>
+
+    <form class="box m-6">
+
+        <div class="field">
+          <label class="label">Никнейм</label>
+          <div class="control">
+            <input class="input" type="text" name="username" placeholder="username" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="label">Эмейл</label>
+          <div class="control">
+            <input class="input" type="email" placeholder="example@gmail.com" />
+          </div>
+        </div>
+      
+        <div class="field">
+          <label class="label">Пароль</label>
+          <div class="control">
+            <input class="input" type="password" placeholder="********" />
+          </div>
+        </div>
+        <span class="has-text-grey">Уже <a href="login.html">есть аккаунт</a>?</span>
+
+        <br>
+        <br>
+
+      <button class="button is-link">зарегестрироваться</button>
+
+    </form>
+    <script src="./script.js"></script>
+</body>
+</html>
